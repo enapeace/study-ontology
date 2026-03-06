@@ -68,14 +68,14 @@
 3. **JSON 로드**
    - `json.load(open(data_json_path, encoding="utf-8"))` 로 10건 리스트 로드.
 
-4. **URI 설계 (인스턴스 식별자)**
+4. **URI 설계 (인스턴스 식별자)** __ 확인 필요
    - **Article**: `ex:Article/<pmid>` (예: `http://example.org/pubmed-ontology#Article/34813064`).
    - **Author**: `ex:Author/<lastname>_<forename>` 형태로 한 문자열 만들어서 사용 (공백은 `_` 등으로 치환). 같은 문자열이면 같은 Author 인스턴스.
    - **Journal**: `ex:Journal/<저널명>` (저널명을 URL-safe 하게 인코딩).
    - **MeSHTerm**: `ex:MeSHTerm/<MeSH문자열>` (문자열을 URL-safe 하게 인코딩).
    - 접두사 `ex`는 `pubmed_ontology.ttl`의 `ex:` 와 동일한 URI로 맞추기.
 
-5. **RDF 트리플 생성 (JSON → RDF)**  
+5. **RDF 트리플 생성 (JSON → RDF)**  __ 확인 필요
    각 논문(객체)에 대해:
    - Article 인스턴스 URI에 `rdf:type ex:Article` 추가.
    - `ex:hasTitle`, `ex:hasAbstract`, `ex:hasPubDate` 는 리터럴로 추가 (문자열).
