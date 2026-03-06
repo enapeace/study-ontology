@@ -56,3 +56,8 @@ htmlcov/
 *.log
 *.tmp
 Untitled
+
+
+# data-fetch/output/*.xml
+data-fetch/output/*.xml
+data-fetch/output/*.json
