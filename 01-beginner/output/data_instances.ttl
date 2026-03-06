@@ -1,0 +1,608 @@
+@prefix ex: <http://example.org/pubmed-ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/pubmed-ontology#Article/24202395> a ex:Article ;
+    ex:hasAbstract "Cancers develop in complex tissue environments, which they depend on for sustained growth, invasion and metastasis. Unlike tumor cells, stromal cell types within the tumor microenvironment (TME) are genetically stable and thus represent an attractive therapeutic target with reduced risk of resistance and tumor recurrence. However, specifically disrupting the pro-tumorigenic TME is a challenging undertaking, as the TME has diverse capacities to induce both beneficial and adverse consequences for tumorigenesis. Furthermore, many studies have shown that the microenvironment is capable of normalizing tumor cells, suggesting that re-education of stromal cells, rather than targeted ablation per se, may be an effective strategy for treating cancer. Here we discuss the paradoxical roles of the TME during specific stages of cancer progression and metastasis, as well as recent therapeutic attempts to re-educate stromal cells within the TME to have anti-tumorigenic effects." ;
+    ex:hasAuthor <http://example.org/pubmed-ontology#Author/Joyce_Johanna%20A>,
+        <http://example.org/pubmed-ontology#Author/Quail_Daniela%20F> ;
+    ex:hasMeSH <http://example.org/pubmed-ontology#MeSHTerm/Cell%20Cycle%20Checkpoints>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Disease%20Progression>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Humans>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Immunotherapy>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Inflammation>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Macrophages>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Models%2C%20Biological>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Neoplasm%20Invasiveness>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Neoplasm%20Metastasis>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Neoplasms>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Neovascularization%2C%20Pathologic>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Stromal%20Cells>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Tumor%20Microenvironment> ;
+    ex:hasPubDate "2013-Nov" ;
+    ex:hasTitle "Microenvironmental regulation of tumor progression and metastasis." ;
+    ex:publishedIn <http://example.org/pubmed-ontology#Journal/Nature%20medicine> .
+
+<http://example.org/pubmed-ontology#Article/27300434> a ex:Article ;
+    ex:hasAbstract "YAP and TAZ are highly related transcriptional regulators pervasively activated in human malignancies. Recent work indicates that, remarkably, YAP/TAZ are essential for cancer initiation or growth of most solid tumors. Their activation induces cancer stem cell attributes, proliferation, chemoresistance, and metastasis. YAP/TAZ are sensors of the structural and mechanical features of the cell microenvironment. A number of cancer-associated extrinsic and intrinsic cues conspire to overrule the YAP-inhibiting microenvironment of normal tissues, including changes in mechanotransduction, inflammation, oncogenic signaling, and regulation of the Hippo pathway. Addiction to YAP/TAZ thus potentially represents a central cancer vulnerability that may be exploited therapeutically." ;
+    ex:hasAuthor <http://example.org/pubmed-ontology#Author/Cordenonsi_Michelangelo>,
+        <http://example.org/pubmed-ontology#Author/Piccolo_Stefano>,
+        <http://example.org/pubmed-ontology#Author/Zanconato_Francesca> ;
+    ex:hasMeSH <http://example.org/pubmed-ontology#MeSHTerm/Adaptor%20Proteins%2C%20Signal%20Transducing>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Animals>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Cell%20Proliferation>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Drug%20Resistance%2C%20Neoplasm>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Hippo%20Signaling%20Pathway>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Humans>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Intracellular%20Signaling%20Peptides%20and%20Proteins>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Mechanotransduction%2C%20Cellular>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Neoplasms>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Neoplastic%20Stem%20Cells>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Phosphoproteins>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Protein%20Serine-Threonine%20Kinases>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Signal%20Transduction>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Trans-Activators>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Transcription%20Factors>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Transcriptional%20Coactivator%20with%20PDZ-Binding%20Motif%20Proteins>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Tumor%20Microenvironment>,
+        <http://example.org/pubmed-ontology#MeSHTerm/YAP-Signaling%20Proteins> ;
+    ex:hasPubDate "2016-Jun-13" ;
+    ex:hasTitle "YAP/TAZ at the Roots of Cancer." ;
+    ex:publishedIn <http://example.org/pubmed-ontology#Journal/Cancer%20cell> .
+
+<http://example.org/pubmed-ontology#Article/29988129> a ex:Article ;
+    ex:hasAbstract "Cancer cells are embedded in the tumor microenvironment (TME), a complex ecosystem of stromal cells. Here, we present a 52,698-cell catalog of the TME transcriptome in human lung tumors at single-cell resolution, validated in independent samples where 40,250 additional cells were sequenced. By comparing with matching non-malignant lung samples, we reveal a highly complex TME that profoundly molds stromal cells. We identify 52 stromal cell subtypes, including novel subpopulations in cell types hitherto considered to be homogeneous, as well as transcription factors underlying their heterogeneity. For instance, we discover fibroblasts expressing different collagen sets, endothelial cells downregulating immune cell homing and genes coregulated with established immune checkpoint transcripts and correlating with T-cell activity. By assessing marker genes for these cell subtypes in bulk RNA-sequencing data from 1,572 patients, we illustrate how these correlate with survival, while immunohistochemistry for selected markers validates them as separate cellular entities in an independent series of lung tumors. Hence, in providing a comprehensive catalog of stromal cells types and by characterizing their phenotype and co-optive behavior, this resource provides deeper insights into lung cancer biology that will be helpful in advancing lung cancer diagnosis and therapy." ;
+    ex:hasAuthor <http://example.org/pubmed-ontology#Author/Aerts_Stein>,
+        <http://example.org/pubmed-ontology#Author/Aibar_Sara>,
+        <http://example.org/pubmed-ontology#Author/Bassez_Ayse>,
+        <http://example.org/pubmed-ontology#Author/Boeckx_Bram>,
+        <http://example.org/pubmed-ontology#Author/Burton_Oliver>,
+        <http://example.org/pubmed-ontology#Author/Carmeliet_Peter>,
+        <http://example.org/pubmed-ontology#Author/De%20Leyn_Paul>,
+        <http://example.org/pubmed-ontology#Author/Decaluw%C3%A9_Herbert>,
+        <http://example.org/pubmed-ontology#Author/Lambrechts_Diether>,
+        <http://example.org/pubmed-ontology#Author/Liston_Adrian>,
+        <http://example.org/pubmed-ontology#Author/Nittner_David>,
+        <http://example.org/pubmed-ontology#Author/Pircher_Andreas>,
+        <http://example.org/pubmed-ontology#Author/Thienpont_Bernard>,
+        <http://example.org/pubmed-ontology#Author/Van%20den%20Eynde_Kathleen>,
+        <http://example.org/pubmed-ontology#Author/Vansteenkiste_Johan>,
+        <http://example.org/pubmed-ontology#Author/Verbeken_Erik>,
+        <http://example.org/pubmed-ontology#Author/Wauters_Els>,
+        <http://example.org/pubmed-ontology#Author/Weynand_Birgit> ;
+    ex:hasMeSH <http://example.org/pubmed-ontology#MeSHTerm/B-Lymphocytes>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Biomarkers%2C%20Tumor>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Down-Regulation>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Endothelial%20Cells>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Fibroblasts>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Humans>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Lung>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Lung%20Neoplasms>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Myeloid%20Cells>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Neoplasms>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Phenotype>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Sequence%20Analysis%2C%20RNA>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Single-Cell%20Analysis>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Stromal%20Cells>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Survival%20Analysis>,
+        <http://example.org/pubmed-ontology#MeSHTerm/T-Lymphocytes>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Tumor%20Microenvironment> ;
+    ex:hasPubDate "2018-07-09" ;
+    ex:hasTitle "Phenotype molding of stromal cells in the lung tumor microenvironment." ;
+    ex:publishedIn <http://example.org/pubmed-ontology#Journal/Nature%20medicine> .
+
+<http://example.org/pubmed-ontology#Article/30146333> a ex:Article ;
+    ex:hasAbstract "The Notch signaling pathway regulates many aspects of cancer biology. Most attention has been given to its role in the transformed cell. However, it is now clear that cancer progression and metastasis depend on the bidirectional interactions between cancer cells and their environment, forming the tumor microenvironment (TME). These interactions are mediated and constantly evolve through paracrine and juxtacrine signaling. In this review, we discuss how Notch signaling takes an important part in regulating the crosstalk between the different compartments of the TME. We also address the consequences of the Notch-TME involvement from a therapeutic perspective." ;
+    ex:hasAuthor <http://example.org/pubmed-ontology#Author/Mehlen_Patrick>,
+        <http://example.org/pubmed-ontology#Author/Meurette_Olivier> ;
+    ex:hasMeSH <http://example.org/pubmed-ontology#MeSHTerm/Gene%20Expression%20Regulation%2C%20Neoplastic>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Humans>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Neoplasm%20Metastasis>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Neoplasms>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Receptors%2C%20Notch>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Signal%20Transduction>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Tumor%20Microenvironment> ;
+    ex:hasPubDate "2018-08-23" ;
+    ex:hasTitle "Notch Signaling in the Tumor Microenvironment." ;
+    ex:publishedIn <http://example.org/pubmed-ontology#Journal/Cancer%20cell> .
+
+<http://example.org/pubmed-ontology#Article/32050092> a ex:Article ;
+    ex:hasAbstract "Triple negative breast cancer (TNBC) is most aggressive subtype of breast cancers with high probability of metastasis as well as lack of specific targets and targeted therapeutics. TNBC is characterized with unique tumor microenvironment (TME), which differs from other subtypes. TME is associated with induction of proliferation, angiogenesis, inhibition of apoptosis and immune system suppression, and drug resistance. Exosomes are promising nanovesicles, which orchestrate the TME by communicating with different cells within TME. The components of TME including transformed ECM, soluble factors, immune suppressive cells, epigenetic modifications and re-programmed fibroblasts together hamper antitumor response and helps progression and metastasis of TNBCs. Therefore, TME could be a therapeutic target of TNBC. The current review presents latest updates on the role of exosomes in modulation of TME, approaches for targeting TME and combination of immune checkpoint inhibitors and target chemotherapeutics. Finally, we also discussed various phytochemicals that alter genetic, transcriptomic and proteomic profiles of TME along with current challenges and future implications. Thus, as TME is associated with the hallmarks of TNBC, the understanding of the impact of different components can improve the clinical benefits of TNBC patients." ;
+    ex:hasAuthor <http://example.org/pubmed-ontology#Author/Dasari_Venkata%20Ramesh>,
+        <http://example.org/pubmed-ontology#Author/Deepak_K%20G%20K>,
+        <http://example.org/pubmed-ontology#Author/Malla_Rama%20Rao>,
+        <http://example.org/pubmed-ontology#Author/Nagaraju_Ganji%20Purnachandra>,
+        <http://example.org/pubmed-ontology#Author/Rao_D%20N>,
+        <http://example.org/pubmed-ontology#Author/S_Nagini>,
+        <http://example.org/pubmed-ontology#Author/Vempati_Rahul> ;
+    ex:hasMeSH <http://example.org/pubmed-ontology#MeSHTerm/Animals>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Antineoplastic%20Agents%2C%20Phytogenic>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Antineoplastic%20Combined%20Chemotherapy%20Protocols>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Apoptosis>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Epigenesis%2C%20Genetic>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Exome>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Female>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Humans>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Molecular%20Targeted%20Therapy>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Neoplasm%20Metastasis>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Neoplastic%20Stem%20Cells>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Triple%20Negative%20Breast%20Neoplasms>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Tumor%20Microenvironment> ;
+    ex:hasPubDate "2020-02-09" ;
+    ex:hasTitle "Tumor microenvironment: Challenges and opportunities in targeting metastasis of triple negative breast cancer." ;
+    ex:publishedIn <http://example.org/pubmed-ontology#Journal/Pharmacological%20research> .
+
+<http://example.org/pubmed-ontology#Article/32185706> a ex:Article ;
+    ex:hasAbstract "Immunotherapies that target PD-1/PD-L1 axis have shown unprecedented success in a wide variety of human cancers. PD-1 is one of the key coinhibitory receptors expressed on T cells upon T cell activation. After engagement with its ligands, mainly PD-L1, PD-1 is activated and recruits the phosphatase SHP-2 in proximity to T cell receptor (TCR) and CD28 signaling. This event results in dephosphorylation and attenuation of key molecules in TCR and CD28 pathway, leading to inhibition of T cell proliferation, activation, cytokine production, altered metabolism and cytotoxic T lymphocytes (CTLs) killer functions, and eventual death of activated T cells. Bodies evolve coinhibitory pathways controlling T cell response magnitude and duration to limit tissue damage and maintain self-tolerance. However, tumor cells hijack these inhibitory pathways to escape host immune surveillance by overexpression of PD-L1. This provides the scientific rationale for clinical application of immune checkpoint inhibitors in oncology. The aberrantly high expression of PD-L1 in tumor microenvironment (TME) can be attributable to the \"primary\" activation of multiple oncogenic signaling and the \"secondary\" induction by inflammatory factors such as IFN-γ. Clinically, antibodies targeting PD-1/PD-L1 reinvigorate the \"exhausted\" T cells in TME and show remarkable objective response and durable remission with acceptable toxicity profile in large numbers of tumors such as melanoma, lymphoma, and mismatch-repair deficient tumors. Nevertheless, most patients are still refractory to anti-PD-1/PD-L1 therapy. Identifying the predictive biomarkers and design rational PD-1-based combination therapy become the priorities in cancer immunotherapy. PD-L1 expression, cytotoxic T lymphocytes infiltration, and tumor mutation burden (TMB) are generally considered as the most important factors affecting the effectiveness of PD-1/PD-L1 blockade. The revolution in cancer immunotherapy achieved by PD-1/PD-L1 blockade offe…" ;
+    ex:hasAuthor <http://example.org/pubmed-ontology#Author/Ai_Luoyan>,
+        <http://example.org/pubmed-ontology#Author/Xu_Antao>,
+        <http://example.org/pubmed-ontology#Author/Xu_Jie> ;
+    ex:hasMeSH <http://example.org/pubmed-ontology#MeSHTerm/Animals>,
+        <http://example.org/pubmed-ontology#MeSHTerm/B7-H1%20Antigen>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Humans>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Immunotherapy>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Neoplasms>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Programmed%20Cell%20Death%201%20Receptor>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Signal%20Transduction>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Tumor%20Microenvironment> ;
+    ex:hasPubDate "2020" ;
+    ex:hasTitle "Roles of PD-1/PD-L1 Pathway: Signaling, Cancer, and Beyond." ;
+    ex:publishedIn <http://example.org/pubmed-ontology#Journal/Advances%20in%20experimental%20medicine%20and%20biology> .
+
+<http://example.org/pubmed-ontology#Article/33546704> a ex:Article ;
+    ex:hasAbstract "The overlapping metabolic reprogramming of cancer and immune cells is a putative determinant of the antitumor immune response in cancer. Increased evidence suggests that cancer metabolism not only plays a crucial role in cancer signaling for sustaining tumorigenesis and survival, but also has wider implications in the regulation of antitumor immune response through both the release of metabolites and affecting the expression of immune molecules, such as lactate, PGE2, arginine, etc. Actually, this energetic interplay between tumor and immune cells leads to metabolic competition in the tumor ecosystem, limiting nutrient availability and leading to microenvironmental acidosis, which hinders immune cell function. More interestingly, metabolic reprogramming is also indispensable in the process of maintaining self and body homeostasis by various types of immune cells. At present, more and more studies pointed out that immune cell would undergo metabolic reprogramming during the process of proliferation, differentiation, and execution of effector functions, which is essential to the immune response. Herein, we discuss how metabolic reprogramming of cancer cells and immune cells regulate antitumor immune response and the possible approaches to targeting metabolic pathways in the context of anticancer immunotherapy. We also describe hypothetical combination treatments between immunotherapy and metabolic intervening that could be used to better unleash the potential of anticancer therapies." ;
+    ex:hasAuthor <http://example.org/pubmed-ontology#Author/Han_Yaqian>,
+        <http://example.org/pubmed-ontology#Author/Liang_Jiaxin>,
+        <http://example.org/pubmed-ontology#Author/Liao_Qianjin>,
+        <http://example.org/pubmed-ontology#Author/Lin_Jinguan>,
+        <http://example.org/pubmed-ontology#Author/Luo_Xia>,
+        <http://example.org/pubmed-ontology#Author/Oyang_Linda>,
+        <http://example.org/pubmed-ontology#Author/Pan_Qing>,
+        <http://example.org/pubmed-ontology#Author/Rao_Shan>,
+        <http://example.org/pubmed-ontology#Author/Shi_Yingrui>,
+        <http://example.org/pubmed-ontology#Author/Su_Min>,
+        <http://example.org/pubmed-ontology#Author/Tan_Shiming>,
+        <http://example.org/pubmed-ontology#Author/Tang_Lu>,
+        <http://example.org/pubmed-ontology#Author/Tang_Yanyan>,
+        <http://example.org/pubmed-ontology#Author/Wang_Hui>,
+        <http://example.org/pubmed-ontology#Author/Wu_Nayiyuan>,
+        <http://example.org/pubmed-ontology#Author/Xia_Longzheng>,
+        <http://example.org/pubmed-ontology#Author/Yang_Yiqing>,
+        <http://example.org/pubmed-ontology#Author/Yi_Pin>,
+        <http://example.org/pubmed-ontology#Author/Zhou_Yujuan> ;
+    ex:hasMeSH <http://example.org/pubmed-ontology#MeSHTerm/Adaptive%20Immunity>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Biomarkers>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Biomarkers%2C%20Tumor>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Disease%20Susceptibility>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Energy%20Metabolism>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Humans>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Immune%20System>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Immunity>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Immunity%2C%20Innate>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Metabolic%20Networks%20and%20Pathways>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Neoplasms>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Nutrients>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Signal%20Transduction>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Tumor%20Microenvironment> ;
+    ex:hasPubDate "2021-02-05" ;
+    ex:hasTitle "The cancer metabolic reprogramming and immune response." ;
+    ex:publishedIn <http://example.org/pubmed-ontology#Journal/Molecular%20cancer> .
+
+<http://example.org/pubmed-ontology#Article/34635121> a ex:Article ;
+    ex:hasAbstract "Cancer-associated fibroblasts (CAFs), a stromal cell population with cell-of-origin, phenotypic and functional heterogeneity, are the most essential components of the tumor microenvironment (TME). Through multiple pathways, activated CAFs can promote tumor growth, angiogenesis, invasion and metastasis, along with extracellular matrix (ECM) remodeling and even chemoresistance. Numerous previous studies have confirmed the critical role of the interaction between CAFs and tumor cells in tumorigenesis and development. However, recently, the mutual effects of CAFs and the tumor immune microenvironment (TIME) have been identified as another key factor in promoting tumor progression. The TIME mainly consists of distinct immune cell populations in tumor islets and is highly associated with the antitumor immunological state in the TME. CAFs interact with tumor-infiltrating immune cells as well as other immune components within the TIME via the secretion of various cytokines, growth factors, chemokines, exosomes and other effector molecules, consequently shaping an immunosuppressive TME that enables cancer cells to evade surveillance of the immune system. In-depth studies of CAFs and immune microenvironment interactions, particularly the complicated mechanisms connecting CAFs with immune cells, might provide novel strategies for subsequent targeted immunotherapies. Herein, we shed light on recent advances regarding the direct and indirect crosstalk between CAFs and infiltrating immune cells and further summarize the possible immunoinhibitory mechanisms induced by CAFs in the TME. In addition, we present current related CAF-targeting immunotherapies and briefly describe some future perspectives on CAF research in the end." ;
+    ex:hasAuthor <http://example.org/pubmed-ontology#Author/Hua_Jie>,
+        <http://example.org/pubmed-ontology#Author/Liang_Chen>,
+        <http://example.org/pubmed-ontology#Author/Liu_Jiang>,
+        <http://example.org/pubmed-ontology#Author/Mao_Xiaoqi>,
+        <http://example.org/pubmed-ontology#Author/Meng_Qingcai>,
+        <http://example.org/pubmed-ontology#Author/Shi_Si>,
+        <http://example.org/pubmed-ontology#Author/Wang_Wei>,
+        <http://example.org/pubmed-ontology#Author/Xu_Jin>,
+        <http://example.org/pubmed-ontology#Author/Yu_Xianjun>,
+        <http://example.org/pubmed-ontology#Author/Zhang_Bo> ;
+    ex:hasMeSH <http://example.org/pubmed-ontology#MeSHTerm/Adaptive%20Immunity>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Animals>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Biomarkers%2C%20Tumor>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Cancer-Associated%20Fibroblasts>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Cell%20Communication>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Disease%20Susceptibility>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Gene%20Expression%20Regulation>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Humans>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Immune%20System>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Immunity%2C%20Innate>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Lymphocytes%2C%20Tumor-Infiltrating>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Neoplasm%20Grading>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Neoplasm%20Metastasis>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Neoplasms>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Signal%20Transduction>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Tumor%20Microenvironment>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Tumor-Associated%20Macrophages> ;
+    ex:hasPubDate "2021-10-11" ;
+    ex:hasTitle "Crosstalk between cancer-associated fibroblasts and immune cells in the tumor microenvironment: new findings and future perspectives." ;
+    ex:publishedIn <http://example.org/pubmed-ontology#Journal/Molecular%20cancer> .
+
+<http://example.org/pubmed-ontology#Article/35844605> a ex:Article ;
+    ex:hasAbstract "Different stimuli can polarize macrophages into two basic types, M1 and M2. Tumor-associated macrophages (TAMs) in the tumor microenvironment (TME) are composed of heterogeneous subpopulations, which include the M1 anti-tumor and M2 pro-tumor phenotypes. TAMs predominantly play a M2-like tumor-promoting role in the TME and regulate various malignant effects, such as angiogenesis, immune suppression, and tumor metastasis; hence, TAMs have emerged as a hot topic of research in cancer therapy. This review focuses on three main aspects of TAMs. First, we summarize macrophage polarization along with the effects on the TME. Second, recent advances and challenges in cancer treatment and the role of M2-like TAMs in immune checkpoint blockade and CAR-T cell therapy are emphasized. Finally, factors, such as signaling pathways, associated with TAM polarization and potential strategies for targeting TAM repolarization to the M1 pro-inflammatory phenotype for cancer therapy are discussed." ;
+    ex:hasAuthor <http://example.org/pubmed-ontology#Author/Gao_Jing>,
+        <http://example.org/pubmed-ontology#Author/Liang_Yuanzheng>,
+        <http://example.org/pubmed-ontology#Author/Wang_Liang> ;
+    ex:hasMeSH <http://example.org/pubmed-ontology#MeSHTerm/Humans>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Immunotherapy>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Macrophages>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Neoplasms>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Tumor%20Microenvironment>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Tumor-Associated%20Macrophages> ;
+    ex:hasPubDate "2022-06-30" ;
+    ex:hasTitle "Shaping Polarization Of Tumor-Associated Macrophages In Cancer Immunotherapy." ;
+    ex:publishedIn <http://example.org/pubmed-ontology#Journal/Frontiers%20in%20immunology> .
+
+<http://example.org/pubmed-ontology#Article/36845131> a ex:Article ;
+    ex:hasAbstract "Hepatocellular carcinoma (HCC) is the most common primary liver malignancy and is the third leading cause of tumor-related mortality worldwide. In recent years, the emergency of immune checkpoint inhibitor (ICI) has revolutionized the management of HCC. Especially, the combination of atezolizumab (anti-PD1) and bevacizumab (anti-VEGF) has been approved by the FDA as the first-line treatment for advanced HCC. Despite great breakthrough in systemic therapy, HCC continues to portend a poor prognosis owing to drug resistance and frequent recurrence. The tumor microenvironment (TME) of HCC is a complex and structured mixture characterized by abnormal angiogenesis, chronic inflammation, and dysregulated extracellular matrix (ECM) remodeling, collectively contributing to the immunosuppressive milieu that in turn prompts HCC proliferation, invasion, and metastasis. The tumor microenvironment coexists and interacts with various immune cells to maintain the development of HCC. It is widely accepted that a dysfunctional tumor-immune ecosystem can lead to the failure of immune surveillance. The immunosuppressive TME is an external cause for immune evasion in HCC consisting of 1) immunosuppressive cells; 2) co-inhibitory signals; 3) soluble cytokines and signaling cascades; 4) metabolically hostile tumor microenvironment; 5) the gut microbiota that affects the immune microenvironment. Importantly, the effectiveness of immunotherapy largely depends on the tumor immune microenvironment (TIME). Also, the gut microbiota and metabolism profoundly affect the immune microenvironment. Understanding how TME affects HCC development and progression will contribute to better preventing HCC-specific immune evasion and overcoming resistance to already developed therapies. In this review, we mainly introduce immune evasion of HCC underlying the role of immune microenvironment, describe the dynamic interaction of immune microenvironment with dysfunctional metabolism and the gut microbiome, and…" ;
+    ex:hasAuthor <http://example.org/pubmed-ontology#Author/Chen_Chen>,
+        <http://example.org/pubmed-ontology#Author/Ding_Yi>,
+        <http://example.org/pubmed-ontology#Author/Qin_Yanru>,
+        <http://example.org/pubmed-ontology#Author/Wang_Zehua> ;
+    ex:hasMeSH <http://example.org/pubmed-ontology#MeSHTerm/Carcinoma%2C%20Hepatocellular>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Ecosystem>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Humans>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Immune%20Evasion>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Immunosuppressive%20Agents>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Liver%20Neoplasms>,
+        <http://example.org/pubmed-ontology#MeSHTerm/Tumor%20Microenvironment> ;
+    ex:hasPubDate "2023-02-10" ;
+    ex:hasTitle "Tumor microenvironment-mediated immune evasion in hepatocellular carcinoma." ;
+    ex:publishedIn <http://example.org/pubmed-ontology#Journal/Frontiers%20in%20immunology> .
+
+ex:hasAbstract a owl:DatatypeProperty ;
+    rdfs:label "has abstract" ;
+    rdfs:comment "논문의 초록(abstract) 텍스트." ;
+    rdfs:domain ex:Article ;
+    rdfs:range xsd:string .
+
+ex:hasAuthor a owl:ObjectProperty ;
+    rdfs:label "has author" ;
+    rdfs:comment "논문과 저자를 연결하는 관계." ;
+    rdfs:domain ex:Article ;
+    rdfs:range ex:Author .
+
+ex:hasMeSH a owl:ObjectProperty ;
+    rdfs:label "has MeSH term" ;
+    rdfs:comment "논문과 MeSH 주제어를 연결하는 관계." ;
+    rdfs:domain ex:Article ;
+    rdfs:range ex:MeSHTerm .
+
+ex:hasPubDate a owl:DatatypeProperty ;
+    rdfs:label "has publication date" ;
+    rdfs:comment "논문의 출판일." ;
+    rdfs:domain ex:Article ;
+    rdfs:range xsd:string .
+
+ex:hasTitle a owl:DatatypeProperty ;
+    rdfs:label "has title" ;
+    rdfs:comment "논문의 제목." ;
+    rdfs:domain ex:Article ;
+    rdfs:range xsd:string .
+
+ex:publishedIn a owl:ObjectProperty ;
+    rdfs:label "published in" ;
+    rdfs:comment "논문이 어떤 저널에 게재되었는지 표현." ;
+    rdfs:domain ex:Article ;
+    rdfs:range ex:Journal .
+
+<http://example.org/pubmed-ontology#Author/Aerts_Stein> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Ai_Luoyan> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Aibar_Sara> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Bassez_Ayse> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Boeckx_Bram> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Burton_Oliver> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Carmeliet_Peter> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Chen_Chen> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Cordenonsi_Michelangelo> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Dasari_Venkata%20Ramesh> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/De%20Leyn_Paul> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Decaluw%C3%A9_Herbert> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Deepak_K%20G%20K> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Ding_Yi> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Gao_Jing> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Han_Yaqian> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Hua_Jie> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Joyce_Johanna%20A> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Lambrechts_Diether> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Liang_Chen> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Liang_Jiaxin> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Liang_Yuanzheng> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Liao_Qianjin> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Lin_Jinguan> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Liston_Adrian> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Liu_Jiang> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Luo_Xia> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Malla_Rama%20Rao> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Mao_Xiaoqi> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Mehlen_Patrick> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Meng_Qingcai> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Meurette_Olivier> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Nagaraju_Ganji%20Purnachandra> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Nittner_David> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Oyang_Linda> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Pan_Qing> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Piccolo_Stefano> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Pircher_Andreas> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Qin_Yanru> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Quail_Daniela%20F> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Rao_D%20N> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Rao_Shan> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/S_Nagini> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Shi_Si> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Shi_Yingrui> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Su_Min> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Tan_Shiming> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Tang_Lu> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Tang_Yanyan> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Thienpont_Bernard> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Van%20den%20Eynde_Kathleen> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Vansteenkiste_Johan> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Vempati_Rahul> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Verbeken_Erik> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Wang_Hui> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Wang_Liang> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Wang_Wei> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Wang_Zehua> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Wauters_Els> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Weynand_Birgit> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Wu_Nayiyuan> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Xia_Longzheng> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Xu_Antao> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Xu_Jie> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Xu_Jin> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Yang_Yiqing> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Yi_Pin> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Yu_Xianjun> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Zanconato_Francesca> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Zhang_Bo> a ex:Author .
+
+<http://example.org/pubmed-ontology#Author/Zhou_Yujuan> a ex:Author .
+
+<http://example.org/pubmed-ontology#Journal/Advances%20in%20experimental%20medicine%20and%20biology> a ex:Journal .
+
+<http://example.org/pubmed-ontology#Journal/Pharmacological%20research> a ex:Journal .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Adaptor%20Proteins%2C%20Signal%20Transducing> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Antineoplastic%20Agents%2C%20Phytogenic> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Antineoplastic%20Combined%20Chemotherapy%20Protocols> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Apoptosis> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/B-Lymphocytes> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/B7-H1%20Antigen> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Biomarkers> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Cancer-Associated%20Fibroblasts> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Carcinoma%2C%20Hepatocellular> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Cell%20Communication> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Cell%20Cycle%20Checkpoints> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Cell%20Proliferation> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Disease%20Progression> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Down-Regulation> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Drug%20Resistance%2C%20Neoplasm> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Ecosystem> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Endothelial%20Cells> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Energy%20Metabolism> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Epigenesis%2C%20Genetic> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Exome> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Female> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Fibroblasts> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Gene%20Expression%20Regulation> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Gene%20Expression%20Regulation%2C%20Neoplastic> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Hippo%20Signaling%20Pathway> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Immune%20Evasion> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Immunity> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Immunosuppressive%20Agents> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Inflammation> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Intracellular%20Signaling%20Peptides%20and%20Proteins> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Liver%20Neoplasms> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Lung> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Lung%20Neoplasms> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Lymphocytes%2C%20Tumor-Infiltrating> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Mechanotransduction%2C%20Cellular> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Metabolic%20Networks%20and%20Pathways> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Models%2C%20Biological> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Molecular%20Targeted%20Therapy> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Myeloid%20Cells> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Neoplasm%20Grading> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Neoplasm%20Invasiveness> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Neovascularization%2C%20Pathologic> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Nutrients> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Phenotype> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Phosphoproteins> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Programmed%20Cell%20Death%201%20Receptor> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Protein%20Serine-Threonine%20Kinases> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Receptors%2C%20Notch> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Sequence%20Analysis%2C%20RNA> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Single-Cell%20Analysis> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Survival%20Analysis> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/T-Lymphocytes> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Trans-Activators> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Transcription%20Factors> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Transcriptional%20Coactivator%20with%20PDZ-Binding%20Motif%20Proteins> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Triple%20Negative%20Breast%20Neoplasms> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/YAP-Signaling%20Proteins> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#Journal/Cancer%20cell> a ex:Journal .
+
+<http://example.org/pubmed-ontology#Journal/Frontiers%20in%20immunology> a ex:Journal .
+
+<http://example.org/pubmed-ontology#Journal/Molecular%20cancer> a ex:Journal .
+
+<http://example.org/pubmed-ontology#Journal/Nature%20medicine> a ex:Journal .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Adaptive%20Immunity> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Disease%20Susceptibility> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Immune%20System> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Immunity%2C%20Innate> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Macrophages> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Neoplastic%20Stem%20Cells> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Stromal%20Cells> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Tumor-Associated%20Macrophages> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Biomarkers%2C%20Tumor> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Immunotherapy> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Animals> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Neoplasm%20Metastasis> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Signal%20Transduction> a ex:MeSHTerm .
+
+ex:Journal a owl:Class ;
+    rdfs:label "Journal" ;
+    rdfs:comment "논문이 게재된 저널을 표현하는 클래스." .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Neoplasms> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Humans> a ex:MeSHTerm .
+
+<http://example.org/pubmed-ontology#MeSHTerm/Tumor%20Microenvironment> a ex:MeSHTerm .
+
+ex:Article a owl:Class ;
+    rdfs:label "Article" ;
+    rdfs:comment "학술 논문 메타데이터를 표현하는 클래스." .
+
+ex:Author a owl:Class ;
+    rdfs:label "Author" ;
+    rdfs:comment "논문의 저자를 표현하는 클래스." .
+
+ex:MeSHTerm a owl:Class ;
+    rdfs:label "MeSH Term" ;
+    rdfs:comment "논문에 부여된 MeSH 주제어를 표현하는 클래스." .
+

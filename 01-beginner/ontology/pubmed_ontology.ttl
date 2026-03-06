@@ -1,1 +1,69 @@
-#
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex:   <http://example.org/pubmed-ontology#> .
+
+############################
+# 클래스 정의
+############################
+
+ex:Article a owl:Class ;  
+    rdfs:label "Article" ;
+    rdfs:comment "학술 논문 메타데이터를 표현하는 클래스." .
+
+ex:Author a owl:Class ;
+    rdfs:label "Author" ;
+    rdfs:comment "논문의 저자를 표현하는 클래스." .
+
+ex:Journal a owl:Class ;
+    rdfs:label "Journal" ;
+    rdfs:comment "논문이 게재된 저널을 표현하는 클래스." .
+
+ex:MeSHTerm a owl:Class ;
+    rdfs:label "MeSH Term" ;
+    rdfs:comment "논문에 부여된 MeSH 주제어를 표현하는 클래스." .
+
+############################
+# 데이터 속성 (literal 범위)
+############################
+
+ex:hasTitle a owl:DatatypeProperty ;
+    rdfs:label "has title" ;
+    rdfs:comment "논문의 제목." ;
+    rdfs:domain ex:Article ;
+    rdfs:range xsd:string .
+
+ex:hasAbstract a owl:DatatypeProperty ;
+    rdfs:label "has abstract" ;
+    rdfs:comment "논문의 초록(abstract) 텍스트." ;
+    rdfs:domain ex:Article ;
+    rdfs:range xsd:string .
+
+ex:hasPubDate a owl:DatatypeProperty ;
+    rdfs:label "has publication date" ;
+    rdfs:comment "논문의 출판일." ;
+    rdfs:domain ex:Article ;
+    rdfs:range xsd:string .  # ISO 날짜 문자열이라면 xsd:date 로 바꿀 수도 있음
+
+############################
+# 객체 속성 (개체-개체 관계)
+############################
+
+ex:hasAuthor a owl:ObjectProperty ;
+    rdfs:label "has author" ;
+    rdfs:comment "논문과 저자를 연결하는 관계." ;
+    rdfs:domain ex:Article ;
+    rdfs:range ex:Author .
+
+ex:publishedIn a owl:ObjectProperty ;
+    rdfs:label "published in" ;
+    rdfs:comment "논문이 어떤 저널에 게재되었는지 표현." ;
+    rdfs:domain ex:Article ;
+    rdfs:range ex:Journal .
+
+ex:hasMeSH a owl:ObjectProperty ;
+    rdfs:label "has MeSH term" ;
+    rdfs:comment "논문과 MeSH 주제어를 연결하는 관계." ;
+    rdfs:domain ex:Article ;
+    rdfs:range ex:MeSHTerm .
