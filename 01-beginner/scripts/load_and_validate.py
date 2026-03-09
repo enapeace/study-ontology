@@ -45,12 +45,12 @@ def build_graph(
     """
     g = Graph()
 
-    # 온톨로지 스키마 로드 
+    # 온톨로지 스키마 로드 - 붕어빵 틀 로드
     g.parse(ontology_ttl_path.as_posix(), format="turtle")
 
     g.bind("ex", ex)
 
-    # JSON 로드
+    # JSON 로드 - 붕어빵 반죽 로드
     raw = json.loads(data_json_path.read_text(encoding="utf-8"))
     if not isinstance(raw, list):
         raise ValueError("입력 JSON은 레코드 리스트(list)여야 합니다.")
