@@ -1,0 +1,142 @@
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix ebkg: <http://example.org/ebkg#> .
+
+<http://example.org/ebkg>
+    a owl:Ontology ;
+    rdfs:label "Evidence-based Biomedical Knowledge Graph Ontology" ;
+    rdfs:comment "중급 설계 문서(design.md) 기반 온톨로지." .
+
+################################
+# 클래스 정의
+################################
+
+ebkg:Document a owl:Class ;
+    rdfs:label "Document" ;
+    rdfs:comment "생물의학 학술 논문(문서) 단위를 표현하는 클래스." .
+
+ebkg:EvidenceChunk a owl:Class ;
+    rdfs:label "Evidence chunk" ;
+    rdfs:comment "abstract 또는 section 등, 문헌 내 근거 단위를 표현하는 클래스." .
+
+ebkg:Gene a owl:Class ;
+    rdfs:label "Gene" ;
+    rdfs:comment "유전자 개체를 표현하는 클래스." .
+
+ebkg:Protein a owl:Class ;
+    rdfs:label "Protein" ;
+    rdfs:comment "단백질 개체를 표현하는 클래스." .
+
+ebkg:Disease a owl:Class ;
+    rdfs:label "Disease" ;
+    rdfs:comment "질병 개체를 표현하는 클래스." .
+
+ebkg:Drug a owl:Class ;
+    rdfs:label "Drug" ;
+    rdfs:comment "약물 또는 화합물 개체를 표현하는 클래스." .
+
+ebkg:Pathway a owl:Class ;
+    rdfs:label "Pathway" ;
+    rdfs:comment "생물학적 경로(pathway)를 표현하는 클래스." .
+
+ebkg:Phenotype a owl:Class ;
+    rdfs:label "Phenotype" ;
+    rdfs:comment "표현형(겉으로 드러나 관찰되는 결과/특성)을 표현하는 클래스." .
+
+ebkg:Assay a owl:Class ;
+    rdfs:label "Assay" ;
+    rdfs:comment "실험 assay(측정방법) 타입을 표현하는 클래스." .
+
+################################
+# 데이터 속성 - 실제 검색(제목이 뭐냐, 청크데이터 보여줘 등)을 위해 필요
+################################
+
+ebkg:hasDocumentId a owl:DatatypeProperty ;
+    rdfs:label "has document id" ;
+    rdfs:comment "Document의 외부 식별자(PMID 등)." ;
+    rdfs:domain ebkg:Document ;
+    rdfs:range xsd:string .
+
+ebkg:hasTitle a owl:DatatypeProperty ;
+    rdfs:label "has title" ;
+    rdfs:comment "Document의 제목." ;
+    rdfs:domain ebkg:Document ;
+    rdfs:range xsd:string .
+
+ebkg:hasChunkText a owl:DatatypeProperty ;
+    rdfs:label "has chunk text" ;
+    rdfs: comment "EvidenceChunk가 어떤 텍스트 근거인지 본문을 담아, 나중에 근거 검증/하이라이트/재추출 가능하게 함. 없으면 청크 노드는 관계만 있고 실제 근거 문장이 비어있게 됨." ;
+    rdfs:domain ebkg:EvidenceChunk ;
+    rdfs:range xsd:string .
+
+ebkg:chunkType a owl:DatatypeProperty ;
+    rdfs:label "chunk type" ;
+    rdfs: comment "abstract만 들어가고, 나중에 본문까지 확장하면 body가 추가됨" ;
+    rdfs:domain ebkg:EvidenceChunk ;
+    rdfs:range xsd:string .
+
+################################
+# 객체 속성 (관계)
+################################
+
+ebkg:hasEvidenceChunk a owl:ObjectProperty ;
+    rdfs:label "has evidence chunk" ;
+    rdfs: comment "hasEvidenceChunk 속성 없으면 Document와 EvidenceChunk를 직접 연결 못해서, 어떤 청크가 어떤 문서 소속인지 약해짐. 있으면 문서-근거 청크 계층이 명확해져서 추적/질의가 쉬움" ;
+    rdfs:domain ebkg:Document ;
+    rdfs:range ebkg:EvidenceChunk .
+
+ebkg:mentions a owl:ObjectProperty ;
+    rdfs:label "mentions" ;
+    rdfs: comment "owl:unionOf (A B C)의미 :  A 또는 B 또는 C 중 하나면 해당 클래스에 속함" ;
+    rdfs:domain [
+        a owl:Class ;
+        owl:unionOf ( ebkg:Document ebkg:EvidenceChunk )
+    ] ;
+    rdfs:range [
+        a owl:Class ;
+        owl:unionOf (
+            ebkg:Gene ebkg:Protein ebkg:Disease ebkg:Drug
+            ebkg:Pathway ebkg:Phenotype ebkg:Assay
+        )
+    ] .
+
+ebkg:associatedWith a owl:ObjectProperty ;
+    rdfs:label "associated with" ;
+    rdfs:domain [
+        a owl:Class ;
+        owl:unionOf (
+            ebkg:Gene ebkg:Protein ebkg:Disease ebkg:Drug
+            ebkg:Pathway ebkg:Phenotype ebkg:Assay
+        )
+    ] ;
+    rdfs:range [
+        a owl:Class ;
+        owl:unionOf (
+            ebkg:Gene ebkg:Protein ebkg:Disease ebkg:Drug
+            ebkg:Pathway ebkg:Phenotype ebkg:Assay
+        )
+    ] .
+
+ebkg:inhibits a owl:ObjectProperty ;
+    rdfs:label "inhibits" ;
+    rdfs:domain [
+        a owl:Class ;
+        owl:unionOf ( ebkg:Drug ebkg:Protein )
+    ] ;
+    rdfs:range [
+        a owl:Class ;
+        owl:unionOf ( ebkg:Protein ebkg:Pathway )
+    ] .
+
+ebkg:activates a owl:ObjectProperty ;
+    rdfs:label "activates" ;
+    rdfs:domain [
+        a owl:Class ;
+        owl:unionOf ( ebkg:Drug ebkg:Protein )
+    ] ;
+    rdfs:range [
+        a owl:Class ;
+        owl:unionOf ( ebkg:Protein ebkg:Pathway )
+    ] .

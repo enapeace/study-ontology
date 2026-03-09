@@ -1,0 +1,516 @@
+[
+  {
+    "pmid": "33546704",
+    "title": "The cancer metabolic reprogramming and immune response.",
+    "abstract": "The overlapping metabolic reprogramming of cancer and immune cells is a putative determinant of the antitumor immune response in cancer. Increased evidence suggests that cancer metabolism not only plays a crucial role in cancer signaling for sustaining tumorigenesis and survival, but also has wider implications in the regulation of antitumor immune response through both the release of metabolites and affecting the expression of immune molecules, such as lactate, PGE2, arginine, etc. Actually, this energetic interplay between tumor and immune cells leads to metabolic competition in the tumor ecosystem, limiting nutrient availability and leading to microenvironmental acidosis, which hinders immune cell function. More interestingly, metabolic reprogramming is also indispensable in the process of maintaining self and body homeostasis by various types of immune cells. At present, more and more studies pointed out that immune cell would undergo metabolic reprogramming during the process of proliferation, differentiation, and execution of effector functions, which is essential to the immune response. Herein, we discuss how metabolic reprogramming of cancer cells and immune cells regulate antitumor immune response and the possible approaches to targeting metabolic pathways in the context of anticancer immunotherapy. We also describe hypothetical combination treatments between immunotherapy and metabolic intervening that could be used to better unleash the potential of anticancer therapies.",
+    "authors": [
+      {
+        "lastname": "Xia",
+        "forename": "Longzheng"
+      },
+      {
+        "lastname": "Oyang",
+        "forename": "Linda"
+      },
+      {
+        "lastname": "Lin",
+        "forename": "Jinguan"
+      },
+      {
+        "lastname": "Tan",
+        "forename": "Shiming"
+      },
+      {
+        "lastname": "Han",
+        "forename": "Yaqian"
+      },
+      {
+        "lastname": "Wu",
+        "forename": "Nayiyuan"
+      },
+      {
+        "lastname": "Yi",
+        "forename": "Pin"
+      },
+      {
+        "lastname": "Tang",
+        "forename": "Lu"
+      },
+      {
+        "lastname": "Pan",
+        "forename": "Qing"
+      },
+      {
+        "lastname": "Rao",
+        "forename": "Shan"
+      },
+      {
+        "lastname": "Liang",
+        "forename": "Jiaxin"
+      },
+      {
+        "lastname": "Tang",
+        "forename": "Yanyan"
+      },
+      {
+        "lastname": "Su",
+        "forename": "Min"
+      },
+      {
+        "lastname": "Luo",
+        "forename": "Xia"
+      },
+      {
+        "lastname": "Yang",
+        "forename": "Yiqing"
+      },
+      {
+        "lastname": "Shi",
+        "forename": "Yingrui"
+      },
+      {
+        "lastname": "Wang",
+        "forename": "Hui"
+      },
+      {
+        "lastname": "Zhou",
+        "forename": "Yujuan"
+      },
+      {
+        "lastname": "Liao",
+        "forename": "Qianjin"
+      }
+    ],
+    "journal": "Molecular cancer",
+    "pub_date": "2021-02-05",
+    "mesh_terms": [
+      "Adaptive Immunity",
+      "Biomarkers",
+      "Biomarkers, Tumor",
+      "Disease Susceptibility",
+      "Energy Metabolism",
+      "Humans",
+      "Immune System",
+      "Immunity",
+      "Immunity, Innate",
+      "Metabolic Networks and Pathways",
+      "Neoplasms",
+      "Nutrients",
+      "Signal Transduction",
+      "Tumor Microenvironment"
+    ]
+  },
+  {
+    "pmid": "34635121",
+    "title": "Crosstalk between cancer-associated fibroblasts and immune cells in the tumor microenvironment: new findings and future perspectives.",
+    "abstract": "Cancer-associated fibroblasts (CAFs), a stromal cell population with cell-of-origin, phenotypic and functional heterogeneity, are the most essential components of the tumor microenvironment (TME). Through multiple pathways, activated CAFs can promote tumor growth, angiogenesis, invasion and metastasis, along with extracellular matrix (ECM) remodeling and even chemoresistance. Numerous previous studies have confirmed the critical role of the interaction between CAFs and tumor cells in tumorigenesis and development. However, recently, the mutual effects of CAFs and the tumor immune microenvironment (TIME) have been identified as another key factor in promoting tumor progression. The TIME mainly consists of distinct immune cell populations in tumor islets and is highly associated with the antitumor immunological state in the TME. CAFs interact with tumor-infiltrating immune cells as well as other immune components within the TIME via the secretion of various cytokines, growth factors, chemokines, exosomes and other effector molecules, consequently shaping an immunosuppressive TME that enables cancer cells to evade surveillance of the immune system. In-depth studies of CAFs and immune microenvironment interactions, particularly the complicated mechanisms connecting CAFs with immune cells, might provide novel strategies for subsequent targeted immunotherapies. Herein, we shed light on recent advances regarding the direct and indirect crosstalk between CAFs and infiltrating immune cells and further summarize the possible immunoinhibitory mechanisms induced by CAFs in the TME. In addition, we present current related CAF-targeting immunotherapies and briefly describe some future perspectives on CAF research in the end.",
+    "authors": [
+      {
+        "lastname": "Mao",
+        "forename": "Xiaoqi"
+      },
+      {
+        "lastname": "Xu",
+        "forename": "Jin"
+      },
+      {
+        "lastname": "Wang",
+        "forename": "Wei"
+      },
+      {
+        "lastname": "Liang",
+        "forename": "Chen"
+      },
+      {
+        "lastname": "Hua",
+        "forename": "Jie"
+      },
+      {
+        "lastname": "Liu",
+        "forename": "Jiang"
+      },
+      {
+        "lastname": "Zhang",
+        "forename": "Bo"
+      },
+      {
+        "lastname": "Meng",
+        "forename": "Qingcai"
+      },
+      {
+        "lastname": "Yu",
+        "forename": "Xianjun"
+      },
+      {
+        "lastname": "Shi",
+        "forename": "Si"
+      }
+    ],
+    "journal": "Molecular cancer",
+    "pub_date": "2021-10-11",
+    "mesh_terms": [
+      "Adaptive Immunity",
+      "Animals",
+      "Biomarkers, Tumor",
+      "Cancer-Associated Fibroblasts",
+      "Cell Communication",
+      "Disease Susceptibility",
+      "Gene Expression Regulation",
+      "Humans",
+      "Immune System",
+      "Immunity, Innate",
+      "Lymphocytes, Tumor-Infiltrating",
+      "Neoplasm Grading",
+      "Neoplasm Metastasis",
+      "Neoplasms",
+      "Signal Transduction",
+      "Tumor Microenvironment",
+      "Tumor-Associated Macrophages"
+    ]
+  },
+  {
+    "pmid": "24202395",
+    "title": "Microenvironmental regulation of tumor progression and metastasis.",
+    "abstract": "Cancers develop in complex tissue environments, which they depend on for sustained growth, invasion and metastasis. Unlike tumor cells, stromal cell types within the tumor microenvironment (TME) are genetically stable and thus represent an attractive therapeutic target with reduced risk of resistance and tumor recurrence. However, specifically disrupting the pro-tumorigenic TME is a challenging undertaking, as the TME has diverse capacities to induce both beneficial and adverse consequences for tumorigenesis. Furthermore, many studies have shown that the microenvironment is capable of normalizing tumor cells, suggesting that re-education of stromal cells, rather than targeted ablation per se, may be an effective strategy for treating cancer. Here we discuss the paradoxical roles of the TME during specific stages of cancer progression and metastasis, as well as recent therapeutic attempts to re-educate stromal cells within the TME to have anti-tumorigenic effects.",
+    "authors": [
+      {
+        "lastname": "Quail",
+        "forename": "Daniela F"
+      },
+      {
+        "lastname": "Joyce",
+        "forename": "Johanna A"
+      }
+    ],
+    "journal": "Nature medicine",
+    "pub_date": "2013-11",
+    "mesh_terms": [
+      "Cell Cycle Checkpoints",
+      "Disease Progression",
+      "Humans",
+      "Immunotherapy",
+      "Inflammation",
+      "Macrophages",
+      "Models, Biological",
+      "Neoplasm Invasiveness",
+      "Neoplasm Metastasis",
+      "Neoplasms",
+      "Neovascularization, Pathologic",
+      "Stromal Cells",
+      "Tumor Microenvironment"
+    ]
+  },
+  {
+    "pmid": "35844605",
+    "title": "Shaping Polarization Of Tumor-Associated Macrophages In Cancer Immunotherapy.",
+    "abstract": "Different stimuli can polarize macrophages into two basic types, M1 and M2. Tumor-associated macrophages (TAMs) in the tumor microenvironment (TME) are composed of heterogeneous subpopulations, which include the M1 anti-tumor and M2 pro-tumor phenotypes. TAMs predominantly play a M2-like tumor-promoting role in the TME and regulate various malignant effects, such as angiogenesis, immune suppression, and tumor metastasis; hence, TAMs have emerged as a hot topic of research in cancer therapy. This review focuses on three main aspects of TAMs. First, we summarize macrophage polarization along with the effects on the TME. Second, recent advances and challenges in cancer treatment and the role of M2-like TAMs in immune checkpoint blockade and CAR-T cell therapy are emphasized. Finally, factors, such as signaling pathways, associated with TAM polarization and potential strategies for targeting TAM repolarization to the M1 pro-inflammatory phenotype for cancer therapy are discussed.",
+    "authors": [
+      {
+        "lastname": "Gao",
+        "forename": "Jing"
+      },
+      {
+        "lastname": "Liang",
+        "forename": "Yuanzheng"
+      },
+      {
+        "lastname": "Wang",
+        "forename": "Liang"
+      }
+    ],
+    "journal": "Frontiers in immunology",
+    "pub_date": "2022-06-30",
+    "mesh_terms": [
+      "Humans",
+      "Immunotherapy",
+      "Macrophages",
+      "Neoplasms",
+      "Tumor Microenvironment",
+      "Tumor-Associated Macrophages"
+    ]
+  },
+  {
+    "pmid": "36845131",
+    "title": "Tumor microenvironment-mediated immune evasion in hepatocellular carcinoma.",
+    "abstract": "Hepatocellular carcinoma (HCC) is the most common primary liver malignancy and is the third leading cause of tumor-related mortality worldwide. In recent years, the emergency of immune checkpoint inhibitor (ICI) has revolutionized the management of HCC. Especially, the combination of atezolizumab (anti-PD1) and bevacizumab (anti-VEGF) has been approved by the FDA as the first-line treatment for advanced HCC. Despite great breakthrough in systemic therapy, HCC continues to portend a poor prognosis owing to drug resistance and frequent recurrence. The tumor microenvironment (TME) of HCC is a complex and structured mixture characterized by abnormal angiogenesis, chronic inflammation, and dysregulated extracellular matrix (ECM) remodeling, collectively contributing to the immunosuppressive milieu that in turn prompts HCC proliferation, invasion, and metastasis. The tumor microenvironment coexists and interacts with various immune cells to maintain the development of HCC. It is widely accepted that a dysfunctional tumor-immune ecosystem can lead to the failure of immune surveillance. The immunosuppressive TME is an external cause for immune evasion in HCC consisting of 1) immunosuppressive cells; 2) co-inhibitory signals; 3) soluble cytokines and signaling cascades; 4) metabolically hostile tumor microenvironment; 5) the gut microbiota that affects the immune microenvironment. Importantly, the effectiveness of immunotherapy largely depends on the tumor immune microenvironment (TIME). Also, the gut microbiota and metabolism profoundly affect the immune microenvironment. Understanding how TME affects HCC development and progression will contribute to better preventing HCC-specific immune evasion and overcoming resistance to already developed therapies. In this review, we mainly introduce immune evasion of HCC underlying the role of immune microenvironment, describe the dynamic interaction of immune microenvironment with dysfunctional metabolism and the gut microbiome, and…",
+    "authors": [
+      {
+        "lastname": "Chen",
+        "forename": "Chen"
+      },
+      {
+        "lastname": "Wang",
+        "forename": "Zehua"
+      },
+      {
+        "lastname": "Ding",
+        "forename": "Yi"
+      },
+      {
+        "lastname": "Qin",
+        "forename": "Yanru"
+      }
+    ],
+    "journal": "Frontiers in immunology",
+    "pub_date": "2023-02-10",
+    "mesh_terms": [
+      "Humans",
+      "Carcinoma, Hepatocellular",
+      "Ecosystem",
+      "Immune Evasion",
+      "Tumor Microenvironment",
+      "Liver Neoplasms",
+      "Immunosuppressive Agents"
+    ]
+  },
+  {
+    "pmid": "27300434",
+    "title": "YAP/TAZ at the Roots of Cancer.",
+    "abstract": "YAP and TAZ are highly related transcriptional regulators pervasively activated in human malignancies. Recent work indicates that, remarkably, YAP/TAZ are essential for cancer initiation or growth of most solid tumors. Their activation induces cancer stem cell attributes, proliferation, chemoresistance, and metastasis. YAP/TAZ are sensors of the structural and mechanical features of the cell microenvironment. A number of cancer-associated extrinsic and intrinsic cues conspire to overrule the YAP-inhibiting microenvironment of normal tissues, including changes in mechanotransduction, inflammation, oncogenic signaling, and regulation of the Hippo pathway. Addiction to YAP/TAZ thus potentially represents a central cancer vulnerability that may be exploited therapeutically.",
+    "authors": [
+      {
+        "lastname": "Zanconato",
+        "forename": "Francesca"
+      },
+      {
+        "lastname": "Cordenonsi",
+        "forename": "Michelangelo"
+      },
+      {
+        "lastname": "Piccolo",
+        "forename": "Stefano"
+      }
+    ],
+    "journal": "Cancer cell",
+    "pub_date": "2016-06-13",
+    "mesh_terms": [
+      "Adaptor Proteins, Signal Transducing",
+      "Animals",
+      "Cell Proliferation",
+      "Drug Resistance, Neoplasm",
+      "Hippo Signaling Pathway",
+      "Humans",
+      "Intracellular Signaling Peptides and Proteins",
+      "Mechanotransduction, Cellular",
+      "Neoplasms",
+      "Neoplastic Stem Cells",
+      "Phosphoproteins",
+      "Protein Serine-Threonine Kinases",
+      "Signal Transduction",
+      "Trans-Activators",
+      "Transcription Factors",
+      "Transcriptional Coactivator with PDZ-Binding Motif Proteins",
+      "Tumor Microenvironment",
+      "YAP-Signaling Proteins"
+    ]
+  },
+  {
+    "pmid": "29988129",
+    "title": "Phenotype molding of stromal cells in the lung tumor microenvironment.",
+    "abstract": "Cancer cells are embedded in the tumor microenvironment (TME), a complex ecosystem of stromal cells. Here, we present a 52,698-cell catalog of the TME transcriptome in human lung tumors at single-cell resolution, validated in independent samples where 40,250 additional cells were sequenced. By comparing with matching non-malignant lung samples, we reveal a highly complex TME that profoundly molds stromal cells. We identify 52 stromal cell subtypes, including novel subpopulations in cell types hitherto considered to be homogeneous, as well as transcription factors underlying their heterogeneity. For instance, we discover fibroblasts expressing different collagen sets, endothelial cells downregulating immune cell homing and genes coregulated with established immune checkpoint transcripts and correlating with T-cell activity. By assessing marker genes for these cell subtypes in bulk RNA-sequencing data from 1,572 patients, we illustrate how these correlate with survival, while immunohistochemistry for selected markers validates them as separate cellular entities in an independent series of lung tumors. Hence, in providing a comprehensive catalog of stromal cells types and by characterizing their phenotype and co-optive behavior, this resource provides deeper insights into lung cancer biology that will be helpful in advancing lung cancer diagnosis and therapy.",
+    "authors": [
+      {
+        "lastname": "Lambrechts",
+        "forename": "Diether"
+      },
+      {
+        "lastname": "Wauters",
+        "forename": "Els"
+      },
+      {
+        "lastname": "Boeckx",
+        "forename": "Bram"
+      },
+      {
+        "lastname": "Aibar",
+        "forename": "Sara"
+      },
+      {
+        "lastname": "Nittner",
+        "forename": "David"
+      },
+      {
+        "lastname": "Burton",
+        "forename": "Oliver"
+      },
+      {
+        "lastname": "Bassez",
+        "forename": "Ayse"
+      },
+      {
+        "lastname": "Decaluwé",
+        "forename": "Herbert"
+      },
+      {
+        "lastname": "Pircher",
+        "forename": "Andreas"
+      },
+      {
+        "lastname": "Van den Eynde",
+        "forename": "Kathleen"
+      },
+      {
+        "lastname": "Weynand",
+        "forename": "Birgit"
+      },
+      {
+        "lastname": "Verbeken",
+        "forename": "Erik"
+      },
+      {
+        "lastname": "De Leyn",
+        "forename": "Paul"
+      },
+      {
+        "lastname": "Liston",
+        "forename": "Adrian"
+      },
+      {
+        "lastname": "Vansteenkiste",
+        "forename": "Johan"
+      },
+      {
+        "lastname": "Carmeliet",
+        "forename": "Peter"
+      },
+      {
+        "lastname": "Aerts",
+        "forename": "Stein"
+      },
+      {
+        "lastname": "Thienpont",
+        "forename": "Bernard"
+      }
+    ],
+    "journal": "Nature medicine",
+    "pub_date": "2018-07-09",
+    "mesh_terms": [
+      "B-Lymphocytes",
+      "Biomarkers, Tumor",
+      "Down-Regulation",
+      "Endothelial Cells",
+      "Fibroblasts",
+      "Humans",
+      "Lung",
+      "Lung Neoplasms",
+      "Myeloid Cells",
+      "Neoplasms",
+      "Phenotype",
+      "Sequence Analysis, RNA",
+      "Single-Cell Analysis",
+      "Stromal Cells",
+      "Survival Analysis",
+      "T-Lymphocytes",
+      "Tumor Microenvironment"
+    ]
+  },
+  {
+    "pmid": "30146333",
+    "title": "Notch Signaling in the Tumor Microenvironment.",
+    "abstract": "The Notch signaling pathway regulates many aspects of cancer biology. Most attention has been given to its role in the transformed cell. However, it is now clear that cancer progression and metastasis depend on the bidirectional interactions between cancer cells and their environment, forming the tumor microenvironment (TME). These interactions are mediated and constantly evolve through paracrine and juxtacrine signaling. In this review, we discuss how Notch signaling takes an important part in regulating the crosstalk between the different compartments of the TME. We also address the consequences of the Notch-TME involvement from a therapeutic perspective.",
+    "authors": [
+      {
+        "lastname": "Meurette",
+        "forename": "Olivier"
+      },
+      {
+        "lastname": "Mehlen",
+        "forename": "Patrick"
+      }
+    ],
+    "journal": "Cancer cell",
+    "pub_date": "2018-08-23",
+    "mesh_terms": [
+      "Gene Expression Regulation, Neoplastic",
+      "Humans",
+      "Neoplasm Metastasis",
+      "Neoplasms",
+      "Receptors, Notch",
+      "Signal Transduction",
+      "Tumor Microenvironment"
+    ]
+  },
+  {
+    "pmid": "32050092",
+    "title": "Tumor microenvironment: Challenges and opportunities in targeting metastasis of triple negative breast cancer.",
+    "abstract": "Triple negative breast cancer (TNBC) is most aggressive subtype of breast cancers with high probability of metastasis as well as lack of specific targets and targeted therapeutics. TNBC is characterized with unique tumor microenvironment (TME), which differs from other subtypes. TME is associated with induction of proliferation, angiogenesis, inhibition of apoptosis and immune system suppression, and drug resistance. Exosomes are promising nanovesicles, which orchestrate the TME by communicating with different cells within TME. The components of TME including transformed ECM, soluble factors, immune suppressive cells, epigenetic modifications and re-programmed fibroblasts together hamper antitumor response and helps progression and metastasis of TNBCs. Therefore, TME could be a therapeutic target of TNBC. The current review presents latest updates on the role of exosomes in modulation of TME, approaches for targeting TME and combination of immune checkpoint inhibitors and target chemotherapeutics. Finally, we also discussed various phytochemicals that alter genetic, transcriptomic and proteomic profiles of TME along with current challenges and future implications. Thus, as TME is associated with the hallmarks of TNBC, the understanding of the impact of different components can improve the clinical benefits of TNBC patients.",
+    "authors": [
+      {
+        "lastname": "Deepak",
+        "forename": "K G K"
+      },
+      {
+        "lastname": "Vempati",
+        "forename": "Rahul"
+      },
+      {
+        "lastname": "Nagaraju",
+        "forename": "Ganji Purnachandra"
+      },
+      {
+        "lastname": "Dasari",
+        "forename": "Venkata Ramesh"
+      },
+      {
+        "lastname": "S",
+        "forename": "Nagini"
+      },
+      {
+        "lastname": "Rao",
+        "forename": "D N"
+      },
+      {
+        "lastname": "Malla",
+        "forename": "Rama Rao"
+      }
+    ],
+    "journal": "Pharmacological research",
+    "pub_date": "2020-02-09",
+    "mesh_terms": [
+      "Animals",
+      "Antineoplastic Agents, Phytogenic",
+      "Antineoplastic Combined Chemotherapy Protocols",
+      "Apoptosis",
+      "Epigenesis, Genetic",
+      "Exome",
+      "Female",
+      "Humans",
+      "Molecular Targeted Therapy",
+      "Neoplasm Metastasis",
+      "Neoplastic Stem Cells",
+      "Triple Negative Breast Neoplasms",
+      "Tumor Microenvironment"
+    ]
+  },
+  {
+    "pmid": "32185706",
+    "title": "Roles of PD-1/PD-L1 Pathway: Signaling, Cancer, and Beyond.",
+    "abstract": "Immunotherapies that target PD-1/PD-L1 axis have shown unprecedented success in a wide variety of human cancers. PD-1 is one of the key coinhibitory receptors expressed on T cells upon T cell activation. After engagement with its ligands, mainly PD-L1, PD-1 is activated and recruits the phosphatase SHP-2 in proximity to T cell receptor (TCR) and CD28 signaling. This event results in dephosphorylation and attenuation of key molecules in TCR and CD28 pathway, leading to inhibition of T cell proliferation, activation, cytokine production, altered metabolism and cytotoxic T lymphocytes (CTLs) killer functions, and eventual death of activated T cells. Bodies evolve coinhibitory pathways controlling T cell response magnitude and duration to limit tissue damage and maintain self-tolerance. However, tumor cells hijack these inhibitory pathways to escape host immune surveillance by overexpression of PD-L1. This provides the scientific rationale for clinical application of immune checkpoint inhibitors in oncology. The aberrantly high expression of PD-L1 in tumor microenvironment (TME) can be attributable to the \"primary\" activation of multiple oncogenic signaling and the \"secondary\" induction by inflammatory factors such as IFN-γ. Clinically, antibodies targeting PD-1/PD-L1 reinvigorate the \"exhausted\" T cells in TME and show remarkable objective response and durable remission with acceptable toxicity profile in large numbers of tumors such as melanoma, lymphoma, and mismatch-repair deficient tumors. Nevertheless, most patients are still refractory to anti-PD-1/PD-L1 therapy. Identifying the predictive biomarkers and design rational PD-1-based combination therapy become the priorities in cancer immunotherapy. PD-L1 expression, cytotoxic T lymphocytes infiltration, and tumor mutation burden (TMB) are generally considered as the most important factors affecting the effectiveness of PD-1/PD-L1 blockade. The revolution in cancer immunotherapy achieved by PD-1/PD-L1 blockade offe…",
+    "authors": [
+      {
+        "lastname": "Ai",
+        "forename": "Luoyan"
+      },
+      {
+        "lastname": "Xu",
+        "forename": "Antao"
+      },
+      {
+        "lastname": "Xu",
+        "forename": "Jie"
+      }
+    ],
+    "journal": "Advances in experimental medicine and biology",
+    "pub_date": "2020",
+    "mesh_terms": [
+      "Animals",
+      "B7-H1 Antigen",
+      "Humans",
+      "Immunotherapy",
+      "Neoplasms",
+      "Programmed Cell Death 1 Receptor",
+      "Signal Transduction",
+      "Tumor Microenvironment"
+    ]
+  }
+]
